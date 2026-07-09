@@ -1,6 +1,11 @@
 # Local Netlify folder
 .netlify
 
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+
 # Local env files
 /web/.env.local
 /admin/.env.local
